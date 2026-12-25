@@ -1,5 +1,5 @@
 
-# Hi! I'm Sanjay Kumar Sakamuri Kamalakar 👋
+# Hi! I'm Sanjay Sakamuri 👋
 
 ### Computer Science Undergraduate | Machine Learning & AI
 - I'm curious about what happens beneath the abstractions of computer science — from memory management to the inductive biases that shape how learning algorithms work.
